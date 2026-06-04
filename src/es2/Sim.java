@@ -7,6 +7,13 @@ public class Sim {
     private Chiamata[] listaChiamate;
 
 //    costruttori
-    public Sim
+    private Sim(String numero){
+        numeroTelefonico=numero;
+        creditoDisponibile=0;
+        listaChiamate=new Chiamata[5];
+    }
 //    metodi
+    public void calls(){
+for (listaChiamate:Chia)
+    }
 }

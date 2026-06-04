@@ -6,8 +6,9 @@ public class Main {
         System.out.println("le dimensioni del rettangolo: "+rettangolo1);
         System.out.println("l'aria del rettangolo :"+rettangolo1.getRectangleA());
         System.out.println("il perimetro del rettangolo: "+rettangolo1.getRectangleP());
-        rettangolo1.stampaRettangolo();
+
 Rettangolo rettangolo2= new Rettangolo(3, 8);
-rettangolo2.stampaDueRettangoli(3,5);
+Rettangolo.stampaRettangolo(rettangolo2);
+Rettangolo.stampaDueRettangoli(rettangolo1, rettangolo2);
     }
 }

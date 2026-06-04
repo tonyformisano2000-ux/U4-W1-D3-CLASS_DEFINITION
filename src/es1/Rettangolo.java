@@ -26,16 +26,12 @@ public class Rettangolo {
 
         return Perimeter;
     }
-    public void stampaRettangolo (){
-        System.out.println("Questa è l'area: "+ getRectangleA() + " Questo è il Perimetro: "+ getRectangleP());
+    public static void stampaRettangolo (Rettangolo r1){
+        System.out.println("Questa è l'area: "+ r1.getRectangleA() + " Questo è il Perimetro: "+ r1.getRectangleP());
     }
-public void stampaDueRettangoli(double h1, double base1){
-        double Perimeter1=(h1*2) + (base1*2);
-    double Perimeter2=(this.h*2) + (this.base*2);
-    double Area1=h1*base1;
-    double Area2=this.h*this.base;
-    double AreaSum= Area1+Area2;
-    System.out.println("ecco l'area ed il perimetro dei rettangoli: "+ " 1) "+ Area1 +" , "+ Perimeter1 + "   2) "+ Area2+" , "+ Perimeter2+ " La somma delle due aree è: "+ AreaSum);
+public static void  stampaDueRettangoli(Rettangolo r1, Rettangolo r2){
+    double AreaSum= r1.getRectangleA()+r2.getRectangleA();
+    System.out.println("ecco l'area ed il perimetro dei rettangoli: "+ " 1) "+ r1.getRectangleA() +" , "+ r1.getRectangleP() + "   2) "+ r2.getRectangleA()+" , "+ r2.getRectangleP()+ " La somma delle due aree è: "+ AreaSum);
 
 }
 }
